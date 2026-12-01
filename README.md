@@ -1,4 +1,5 @@
 # Bank Customer Churn Risk Predictor
+Predictive modeling and risk scoring for bank customer churn using machine learning.
 
 ## Project Overview
 
@@ -190,6 +191,13 @@ This helps explain which features contributed positively or negatively to the mo
 ---
 
 ## Streamlit Application
+
+![Bank Customer Churn Risk Predictor](app_screenshot.png)
+
+The application predicts:
+- Churn probability
+- Risk level
+- Retention recommendation
 
 A Streamlit web application was developed for individual customer churn risk prediction.
 
