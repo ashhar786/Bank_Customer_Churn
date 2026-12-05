@@ -192,7 +192,7 @@ This helps explain which features contributed positively or negatively to the mo
 
 ## Streamlit Application
 
-![Bank Customer Churn Risk Predictor](app_screenshot.png)
+![Bank Customer Churn Risk Predictor]
 
 The application predicts:
 - Churn probability
