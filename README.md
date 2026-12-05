@@ -351,3 +351,10 @@ D:\Bank_Customer_Churn
 In the README, I used your **actual model results and actual risk-distribution results**, rather than adding made-up performance numbers.
 
 Once you've pasted and saved it, tell me **“README saved”**. Then we'll do the next important step: **cleaning/checking `train_model.py` and making sure the project can be run from the root folder**, before GitHub.
+
+
+## Live Application
+
+**Bank Customer Churn Risk Dashboard**
+
+[Click here to open the live application](https://bankcustomerchurn-pexmeehj7nq9fkbvqhvsww.streamlit.app/)
